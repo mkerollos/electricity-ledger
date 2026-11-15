@@ -1,12 +1,12 @@
 {
- "builtAt": "2026-11-08T21:01:51.532Z",
+ "builtAt": "2026-11-15T21:44:28.173Z",
  "networks": [
   {
    "key": "ausgrid",
    "name": "Ausgrid",
    "region": "NSW",
    "file": "plans-ausgrid.json",
-   "planCount": 1505,
+   "planCount": 1474,
    "brandCount": 29,
    "postcodeRestricted": true,
    "ambiguous": null
@@ -16,7 +16,7 @@
    "name": "Endeavour Energy",
    "region": "NSW",
    "file": "plans-endeavour.json",
-   "planCount": 1479,
+   "planCount": 1407,
    "brandCount": 30,
    "postcodeRestricted": true,
    "ambiguous": null
@@ -26,7 +26,7 @@
    "name": "Essential Energy",
    "region": "NSW",
    "file": "plans-essential.json",
-   "planCount": 1665,
+   "planCount": 1599,
    "brandCount": 30,
    "postcodeRestricted": true,
    "ambiguous": "Essential Energy has separate Standard and Far West tariff zones. Plans from both are shown; check your bill for which applies."
@@ -46,7 +46,7 @@
    "name": "Energex",
    "region": "QLD",
    "file": "plans-energex.json",
-   "planCount": 1398,
+   "planCount": 1356,
    "brandCount": 27,
    "postcodeRestricted": true,
    "ambiguous": null
@@ -66,7 +66,7 @@
    "name": "SA Power Networks",
    "region": "SA",
    "file": "plans-sapn.json",
-   "planCount": 636,
+   "planCount": 614,
    "brandCount": 27,
    "postcodeRestricted": true,
    "ambiguous": null
@@ -76,7 +76,7 @@
    "name": "CitiPower",
    "region": "VIC",
    "file": "plans-citipower.json",
-   "planCount": 694,
+   "planCount": 679,
    "brandCount": 25,
    "postcodeRestricted": false,
    "ambiguous": null
@@ -86,7 +86,7 @@
    "name": "AusNet Services",
    "region": "VIC",
    "file": "plans-ausnet.json",
-   "planCount": 689,
+   "planCount": 672,
    "brandCount": 25,
    "postcodeRestricted": false,
    "ambiguous": null
@@ -96,7 +96,7 @@
    "name": "Powercor",
    "region": "VIC",
    "file": "plans-powercor.json",
-   "planCount": 690,
+   "planCount": 677,
    "brandCount": 25,
    "postcodeRestricted": false,
    "ambiguous": null
@@ -106,7 +106,7 @@
    "name": "Jemena",
    "region": "VIC",
    "file": "plans-jemena.json",
-   "planCount": 683,
+   "planCount": 669,
    "brandCount": 25,
    "postcodeRestricted": false,
    "ambiguous": null
@@ -116,7 +116,7 @@
    "name": "United Energy",
    "region": "VIC",
    "file": "plans-united.json",
-   "planCount": 692,
+   "planCount": 676,
    "brandCount": 26,
    "postcodeRestricted": false,
    "ambiguous": null
